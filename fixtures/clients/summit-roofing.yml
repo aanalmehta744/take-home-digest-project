@@ -1,0 +1,18 @@
+# Client instance config — everything client-specific lives here.
+id: summit-roofing
+name: Summit Roofing Co.
+industry: roofing contractor
+timezone: America/Denver
+currency: USD
+digest:
+  recipient: mike@summitroofing.example.com
+  from_name: Summit Growth Desk
+  subject_template: "Summit Roofing weekly numbers — {week_of}"
+  sections:
+    - new_leads
+    - calls_booked
+    - revenue
+  # Note: this client does NOT want a deals_won section — respect the config.
+branding:
+  primary_color: "#b45309"
+  sign_off: "— The Summit growth desk"

@@ -1,0 +1,18 @@
+# Client instance config — everything client-specific lives here.
+id: harborview-dental
+name: Harborview Dental
+industry: dental practice
+timezone: America/New_York
+currency: USD
+digest:
+  recipient: office@harborviewdental.example.com
+  from_name: Harborview Growth Team
+  subject_template: "Your weekly growth report — {week_of}"
+  sections:
+    - new_leads
+    - calls_booked
+    - deals_won
+    - revenue
+branding:
+  primary_color: "#1d4ed8"
+  sign_off: "— Your Harborview growth team"
